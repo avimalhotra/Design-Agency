@@ -1,0 +1,12 @@
+{
+  "name": "figma-make-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/static-site.mjs serve",
+    "build": "node scripts/static-site.mjs build",
+    "preview": "node scripts/static-site.mjs preview",
+    "verify": "node --check js/main.js && node --check scripts/static-site.mjs && node scripts/static-site.mjs verify"
+  }
+}
